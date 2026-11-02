@@ -44726,11 +44726,11 @@
 		},
 		"jamaat": {
 			"source": "mpicc.org.uk (published timetable)",
-			"recordedOn": "2026-11-01",
+			"recordedOn": "2026-11-02",
 			"fajr": "06:15",
 			"dhuhr": "13:00",
 			"asr": "15:00",
-			"maghrib": "16:41",
+			"maghrib": "16:39",
 			"isha": "19:30"
 		},
 		"notes": "Capacity ~600 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-1301)",
