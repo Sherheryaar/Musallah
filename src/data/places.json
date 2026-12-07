@@ -1416,11 +1416,11 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:30",
 			"dhuhr": "12:30",
 			"asr": "14:00",
-			"maghrib": "16:04",
+			"maghrib": "16:00",
 			"isha": "18:30"
 		},
 		"notes": "Registered charity 1187230. Madrasah and youth programmes on site; daily prayer timetable published on Masjidbox.",
@@ -1757,11 +1757,11 @@
 		},
 		"jamaat": {
 			"source": "alhidayaacademy.org (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:45",
 			"dhuhr": "12:30",
-			"asr": "14:30",
-			"maghrib": "15:56",
+			"asr": "14:15",
+			"maghrib": "15:52",
 			"isha": "19:15"
 		},
 		"notes": "Data: OSM (way/1428001236)",
@@ -4592,11 +4592,11 @@
 		},
 		"jamaat": {
 			"source": "attaqwa.org (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "07:15",
 			"dhuhr": "12:40",
 			"asr": "15:00",
-			"maghrib": "15:59",
+			"maghrib": "15:55",
 			"isha": "19:35"
 		},
 		"notes": "Capacity ~30 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB (mib-1086)",
@@ -5896,11 +5896,11 @@
 		},
 		"jamaat": {
 			"source": "belfastislamiccentre.org.uk (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:45",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:00",
 			"dhuhr": "13:15",
 			"asr": "14:00",
-			"maghrib": "16:14",
+			"maghrib": "16:09",
 			"isha": "19:30"
 		},
 		"notes": "Capacity ~700 (MuslimsInBritain.org); Denomination: Salafi; Data: MIB+OSM (mib-67)",
@@ -10695,11 +10695,11 @@
 		],
 		"jamaat": {
 			"source": "eastlondonmosque.org.uk (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:17",
+			"recordedOn": "2026-12-07",
+			"fajr": "06:27",
 			"dhuhr": "12:45",
 			"asr": "14:30",
-			"maghrib": "16:06",
+			"maghrib": "16:02",
 			"isha": "19:30"
 		},
 		"notes": "Capacity ~5000 (MuslimsInBritain.org); Denomination: Maududi / Jamaat-e-Islami; Data: MIB+OSM (mib-1378); One of the largest mosques in the UK. Sisters' entrance via the London Muslim Centre.",
@@ -13052,11 +13052,11 @@
 		},
 		"jamaat": {
 			"source": "goldenmosque.org (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "07:15",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:30",
 			"dhuhr": "13:00",
 			"asr": "14:45",
-			"maghrib": "15:56",
+			"maghrib": "15:52",
 			"isha": "19:00"
 		},
 		"notes": "Capacity ~400 (MuslimsInBritain.org); Denomination: Barelvi; Data: MIB+OSM (mib-2126)",
@@ -14047,11 +14047,11 @@
 		],
 		"jamaat": {
 			"source": "harrowmosque.org.uk (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "07:00",
 			"dhuhr": "13:00",
 			"asr": "14:30",
-			"maghrib": "16:01",
+			"maghrib": "15:57",
 			"isha": "19:20"
 		},
 		"notes": "Capacity ~2100 (MuslimsInBritain.org); Denomination: Barelvi; Data: MIB+OSM (mib-1187)",
@@ -14739,11 +14739,11 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:17",
+			"recordedOn": "2026-12-07",
+			"fajr": "06:27",
 			"dhuhr": "13:00",
 			"asr": "14:30",
-			"maghrib": "16:04",
+			"maghrib": "16:00",
 			"isha": "19:10"
 		},
 		"notes": "Capacity ~300 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-1090)",
@@ -25042,11 +25042,11 @@
 		},
 		"jamaat": {
 			"source": "masjid.kokniluton.co.uk (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:45",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:00",
 			"dhuhr": "12:30",
 			"asr": "14:30",
-			"maghrib": "15:57",
+			"maghrib": "15:55",
 			"isha": "18:30"
 		},
 		"notes": "Capacity ~250 (MuslimsInBritain.org); Data: MIB+OSM (mib-939)",
@@ -29035,11 +29035,11 @@
 		},
 		"jamaat": {
 			"source": "manchesterjamemasjid.com (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:30",
+			"recordedOn": "2026-12-07",
+			"fajr": "06:45",
 			"dhuhr": "13:00",
 			"asr": "14:30",
-			"maghrib": "16:01",
+			"maghrib": "15:59",
 			"isha": "19:15"
 		},
 		"notes": "Denomination: sunni; Data: OSM (way/204657583)",
@@ -30092,11 +30092,11 @@
 		},
 		"jamaat": {
 			"source": "masjidabubakr.co.uk (published timetable)",
-			"recordedOn": "2026-11-26",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:45",
 			"dhuhr": "13:00",
 			"asr": "14:45",
-			"maghrib": "16:03",
+			"maghrib": "15:56",
 			"isha": "19:30"
 		},
 		"notes": "Capacity ~700 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-1394)",
@@ -30431,11 +30431,11 @@
 		},
 		"jamaat": {
 			"source": "owma.org.uk (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:45",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:00",
 			"dhuhr": "13:15",
 			"asr": "15:00",
-			"maghrib": "15:57",
+			"maghrib": "15:53",
 			"isha": "19:45"
 		},
 		"notes": "Capacity ~500 (MuslimsInBritain.org); Denomination: Barelvi; Data: MIB+OSM (mib-1015)",
@@ -31009,11 +31009,11 @@
 		},
 		"jamaat": {
 			"source": "cambridgeislamiccentre.org (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:30",
 			"dhuhr": "13:15",
-			"asr": "13:38",
-			"maghrib": "15:59",
+			"asr": "13:36",
+			"maghrib": "15:56",
 			"isha": "19:00"
 		},
 		"notes": "Capacity ~200 (MuslimsInBritain.org); Denomination: Salafi; Data: MIB+OSM (mib-1138)",
@@ -36094,11 +36094,11 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "07:00",
 			"dhuhr": "12:45",
 			"asr": "14:45",
-			"maghrib": "15:59",
+			"maghrib": "15:55",
 			"isha": "18:45"
 		},
 		"notes": "Capacity ~2500 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-317)",
@@ -40999,11 +40999,11 @@
 		},
 		"jamaat": {
 			"source": "westwoodmosque.org (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:45",
 			"dhuhr": "13:00",
 			"asr": "14:45",
-			"maghrib": "16:02",
+			"maghrib": "15:58",
 			"isha": "18:45"
 		},
 		"notes": "Capacity ~400 (MuslimsInBritain.org); Denomination: Maududi / Jamaat-e-Islami; Data: MIB+OSM (mib-316)",
@@ -43625,12 +43625,12 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:15",
+			"recordedOn": "2026-12-07",
+			"fajr": "06:30",
 			"dhuhr": "13:00",
 			"asr": "15:00",
-			"maghrib": "16:10",
-			"isha": "19:30"
+			"maghrib": "15:55",
+			"isha": "20:00"
 		},
 		"notes": "Capacity ~60 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB (mib-1192)",
 		"source": "MuslimsInBritain.org (with permission)",
@@ -44501,11 +44501,11 @@
 		},
 		"jamaat": {
 			"source": "shahjalaljamemasjid.com (published timetable)",
-			"recordedOn": "2026-11-30",
+			"recordedOn": "2026-12-07",
 			"fajr": "06:30",
 			"dhuhr": "13:15",
 			"asr": "14:30",
-			"maghrib": "16:02",
+			"maghrib": "15:58",
 			"isha": "19:00"
 		},
 		"notes": "Capacity ~200 (MuslimsInBritain.org); Denomination: Barelvi; Data: MIB+OSM (mib-1100)",
@@ -44726,11 +44726,11 @@
 		},
 		"jamaat": {
 			"source": "mpicc.org.uk (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "07:00",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:15",
 			"dhuhr": "13:00",
-			"asr": "14:45",
-			"maghrib": "16:03",
+			"asr": "14:06",
+			"maghrib": "16:00",
 			"isha": "19:30"
 		},
 		"notes": "Capacity ~600 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-1301)",
@@ -45454,11 +45454,11 @@
 		},
 		"jamaat": {
 			"source": "shoreditchmosque.com (published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "07:00",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:10",
 			"dhuhr": "13:15",
 			"asr": "14:30",
-			"maghrib": "15:59",
+			"maghrib": "15:56",
 			"isha": "19:15"
 		},
 		"notes": "Capacity ~450 (MuslimsInBritain.org); Denomination: Deobandi; Data: MIB+OSM (mib-1370)",
@@ -48414,11 +48414,11 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:45",
+			"recordedOn": "2026-12-07",
+			"fajr": "07:00",
 			"dhuhr": "13:00",
 			"asr": "14:15",
-			"maghrib": "16:11",
+			"maghrib": "16:08",
 			"isha": "19:00"
 		},
 		"notes": "Capacity ~600 (MuslimsInBritain.org); Denomination: Maududi / Jamaat-e-Islami; Data: MIB+OSM (mib-594)",
@@ -50119,11 +50119,11 @@
 		],
 		"jamaat": {
 			"source": "Masjidbox (mosque-published timetable)",
-			"recordedOn": "2026-11-30",
-			"fajr": "06:35",
+			"recordedOn": "2026-12-07",
+			"fajr": "06:40",
 			"dhuhr": "13:00",
-			"asr": "14:40",
-			"maghrib": "16:07",
+			"asr": "14:25",
+			"maghrib": "16:04",
 			"isha": "19:00"
 		},
 		"notes": "Denomination: sunni; Data: OSM (way/227651356)",
